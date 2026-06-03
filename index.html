@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium Portfolio of Shameer Shahul M - Applied Data Scientist, Computer Vision Engineer & Machine Learning Expert specializing in industrial AI and real-time deep learning.">
+  <title>SHAMEER SHAHUL M | Premium AI Engineer & Applied Data Scientist</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. AI SYSTEM LOADING SCREEN
+       ========================================================================== -->
+  <div class="loader-wrapper" id="loader">
+    <div class="loader-cyber-brain">
+      <div class="loader-ring"></div>
+      <div class="loader-ring-inner"></div>
+      <div class="loader-core"></div>
+    </div>
+    <div class="loader-text" id="loader-text">INITIALIZING AI AGENT...</div>
+    <div class="loader-progress-bar">
+      <div class="loader-progress" id="loader-progress"></div>
+    </div>
+    <div class="loader-console" id="loader-console">loading kernel modules...</div>
+  </div>
+
+  <!-- ==========================================================================
+       2. AMBIENT GLOWS & BACKGROUND CANVAS
+       ========================================================================== -->
+  <canvas id="particles-canvas"></canvas>
+  <div class="ambient-background"></div>
+  <div class="nebula-glow-1"></div>
+  <div class="nebula-glow-2"></div>
+
+  <!-- ==========================================================================
+       3. NAVIGATION BAR
+       ========================================================================== -->
+  <header class="header-nav" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        SHAMEER<span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-item">About</a>
+        <a href="#skills" class="nav-item">Skills</a>
+        <a href="#experience" class="nav-item">Experience</a>
+        <a href="#projects" class="nav-item">Projects</a>
+        <a href="#achievements" class="nav-item">Achievements</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Theme" aria-label="Toggle Theme">
+          <!-- Sun Icon (shown in dark mode) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <!-- Moon Icon (shown in light mode) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="#contact" class="nav-cta-btn">Hire Me</a>
+      </div>
+
+      <div class="mobile-menu-btn" id="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       4. HERO SECTION
+       ========================================================================== -->
+  <section class="hero-section" id="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge reveal-on-scroll">
+          <span class="hero-badge-pulse"></span>
+          <span>Industrial AI Expert</span>
+        </div>
+        <h1 class="hero-title reveal-on-scroll" style="transition-delay: 0.1s;">
+          SHAMEER SHAHUL M
+        </h1>
+        <div class="hero-subtitle reveal-on-scroll" style="transition-delay: 0.2s;">
+          <span id="typewriter-text"></span><span class="typewriter-cursor"></span>
+        </div>
+        <div class="hero-tagline reveal-on-scroll" style="transition-delay: 0.3s;">
+          Transforming Real-World Problems into Intelligent AI Solutions Through Computer Vision, Deep Learning, and Data Science.
+        </div>
+        <p class="hero-summary reveal-on-scroll" style="transition-delay: 0.4s;">
+          Applied Data Scientist with expertise in Computer Vision, Deep Learning, Machine Learning, and Data Engineering. Experienced in developing and deploying real-time AI systems for industrial environments using YOLO, PyTorch, OpenCV, TensorFlow, SQL, and Python.
+        </p>
+        <div class="hero-actions reveal-on-scroll" style="transition-delay: 0.5s;">
+          <a href="#" class="btn-primary" id="btn-download-resume">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Resume
+          </a>
+          <a href="#projects" class="btn-secondary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/></svg>
+            View Projects
+          </a>
+          <a href="#contact" class="btn-tertiary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Contact Me
+          </a>
+        </div>
+        
+        <!-- Animated stats -->
+        <div class="hero-stats-grid reveal-on-scroll" style="transition-delay: 0.6s;">
+          <div class="hero-stat-card">
+            <span class="stat-number" data-target="2">0</span>
+            <span class="stat-label">Years Exp</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-number" data-target="20">0</span>
+            <span class="stat-label">AI Projects</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-number" data-target="15000" data-step="150">0</span>
+            <span class="stat-label">Images Trained</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-number" data-target="5">0</span>
+            <span class="stat-label">Prod Deployments</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-on-scroll" style="transition-delay: 0.3s;">
+        <div class="profile-orb-container">
+          <div class="profile-glow-ring"></div>
+          <div class="profile-orbit-path">
+            <div class="profile-orbit-node"></div>
+          </div>
+          <div class="profile-image-frame">
+            <img src="profile.png" alt="Shameer Shahul M - Profile Image">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. ABOUT ME SECTION
+       ========================================================================== -->
+  <section class="section-wrapper" id="about">
+    <div class="section-container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-tag">01 // Agent Biography</span>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="section-desc">Get to know the architect behind the intelligent pipelines.</div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-graphic reveal-left">
+          <div class="about-code-panel glass-panel">
+            <div class="code-header">
+              <div class="code-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="code-title">shameer_profile.py</div>
+            </div>
+            <div class="code-body">
+              <p><span class="code-keyword">class</span> <span class="code-class">AIEngineer</span>:</p>
+              <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">def</span> <span class="code-builtin">__init__</span>(self):</p>
+              <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.name = <span class="code-string">"SHAMEER SHAHUL M"</span></p>
+              <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.role = <span class="code-string">"Applied Data Scientist"</span></p>
+              <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.focus = [<span class="code-string">"Computer Vision"</span>, <span class="code-string">"Deep Learning"</span>]</p>
+              <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.tools = [<span class="code-string">"PyTorch"</span>, <span class="code-string">"YOLO"</span>, <span class="code-string">"OpenCV"</span>, <span class="code-string">"SQL"</span>]</p>
+              <br>
+              <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">def</span> <span class="code-builtin">get_philosophy</span>(self):</p>
+              <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">return</span> <span class="code-string">"Transforming real-world noise into high-fidelity AI signal."</span></p>
+              <br>
+              <p><span class="code-comment"># Instantiating the engineer</span></p>
+              <p>engineer = AIEngineer()</p>
+              <p><span class="code-builtin">print</span>(engineer.get_philosophy())</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-details reveal-right">
+          <h3 class="about-heading text-gradient-primary">Bridging Cognitive Models and Industrial Machinery.</h3>
+          <div class="about-paragraphs">
+            <p>I am an Applied Data Scientist currently working at Seewise, where I build industrial-grade Computer Vision and Machine Learning solutions. My expertise spans object detection, deep learning, image processing, data engineering, and AI deployment.</p>
+            <p>I enjoy solving complex business problems through intelligent automation, building scalable AI pipelines, and transforming raw data into actionable insights.</p>
+            <p>My goal is to become a leading AI Engineer specializing in Computer Vision and Large-Scale Intelligent Systems.</p>
+          </div>
+          
+          <div class="about-meta">
+            <div class="about-meta-item">
+              <div class="about-meta-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="about-meta-info">
+                <span class="about-meta-label">Location</span>
+                <span class="about-meta-value">India</span>
+              </div>
+            </div>
+            <div class="about-meta-item">
+              <div class="about-meta-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <div class="about-meta-info">
+                <span class="about-meta-label">Current Role</span>
+                <span class="about-meta-value">Seewise</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. TECHNICAL SKILLS SECTION
+       ========================================================================== -->
+  <section class="section-wrapper" id="skills">
+    <div class="section-container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-tag">02 // Core Matrix</span>
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <div class="section-desc">A deep dive into my specialized tech stack and machine intelligence tools.</div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- 1. Computer Vision -->
+        <div class="skill-category-card glass-panel glass-panel-interactive reveal-on-scroll">
+          <div class="skill-category-header">
+            <div class="skill-category-title">
+              <div class="skill-cat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0Z"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/><path d="M2 12h20"/></svg>
+              </div>
+              <h3>Computer Vision</h3>
+            </div>
+            <div class="skill-logos">
+              <span class="skill-logo-item" title="OpenCV">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 12a3 3 0 1 1 6 0 3 3 0 0 1-6 0Zm12 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm-6-6a3 3 0 1 1 0 6 3 3 0 0 1 0-6Zm0 12a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z" stroke="currentColor" stroke-width="2"/></svg>
+              </span>
+              <span class="skill-logo-item" title="YOLO">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="m5 16 7-9 7 9H5Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="11" r="2" fill="currentColor"/></svg>
+              </span>
+              <span class="skill-logo-item" title="MediaPipe">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="4" r="2" fill="currentColor"/>
+                  <circle cx="6" cy="10" r="2" fill="currentColor"/>
+                  <circle cx="12" cy="12" r="2.5" fill="currentColor"/>
+                  <circle cx="18" cy="10" r="2" fill="currentColor"/>
+                  <circle cx="8" cy="18" r="2" fill="currentColor"/>
+                  <circle cx="16" cy="18" r="2" fill="currentColor"/>
+                  <path d="M12 4 L6 10 M12 4 L18 10 M6 10 L12 12 M18 10 L12 12 M12 12 L8 18 M12 12 L16 18 M8 18 L16 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+          <div class="skills-list">
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Object Detection (YOLOv3-v8)</span>
+                <span class="skill-pct">95%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="95%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Image Segmentation</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="90%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Video Analytics</span>
+                <span class="skill-pct">92%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="92%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Real-Time Monitoring</span>
+                <span class="skill-pct">88%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="88%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Industrial Vision Systems</span>
+                <span class="skill-pct">94%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="94%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Deep Learning -->
+        <div class="skill-category-card glass-panel glass-panel-interactive reveal-on-scroll">
+          <div class="skill-category-header">
+            <div class="skill-category-title">
+              <div class="skill-cat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10Z"/><path d="M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z"/><circle cx="12" cy="12" r="1"/></svg>
+              </div>
+              <h3>Deep Learning</h3>
+            </div>
+            <div class="skill-logos">
+              <span class="skill-logo-item" title="PyTorch">
+                <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.978 3.626 9.11 8.438 9.878l1.062-2.124v-2.254h-1.5c-.828 0-1.5-.672-1.5-1.5s.672-1.5 1.5-1.5h1.5v-1.5h-3c-.828 0-1.5-.672-1.5-1.5s.672-1.5 1.5-1.5h3v-1.5c0-1.657 1.343-3 3-3s3 1.343 3 3v1.5h1.5c.828 0 1.5.672 1.5 1.5s-.672 1.5-1.5 1.5h-1.5v1.5h1.5c.828 0 1.5.672 1.5 1.5s-.672 1.5-1.5 1.5h-1.5v2.254l1.062 2.124C18.374 21.11 22 16.978 22 12c0-5.523-4.477-10-10-10Z"/></svg>
+              </span>
+              <span class="skill-logo-item" title="TensorFlow">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z" stroke="currentColor" stroke-width="2"/><path d="M12 2v20M3 7h18M3 17h18" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+            </div>
+          </div>
+          <div class="skills-list">
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Model Training & Hyperparameter Tuning</span>
+                <span class="skill-pct">92%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="92%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Transfer Learning & Fine-Tuning</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="90%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Neural Network Customization</span>
+                <span class="skill-pct">87%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="87%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Model Compression & Deployment</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Data Science -->
+        <div class="skill-category-card glass-panel glass-panel-interactive reveal-on-scroll">
+          <div class="skill-category-header">
+            <div class="skill-category-title">
+              <div class="skill-cat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              </div>
+              <h3>Data Science</h3>
+            </div>
+            <div class="skill-logos">
+              <span class="skill-logo-item" title="Pandas & NumPy">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/><rect x="14" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/><rect x="3" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/><rect x="14" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/></svg>
+              </span>
+              <span class="skill-logo-item" title="Power BI">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="4" y="14" width="4" height="6" rx="0.5" fill="currentColor"/>
+                  <rect x="10" y="9" width="4" height="11" rx="0.5" fill="currentColor"/>
+                  <rect x="16" y="4" width="4" height="16" rx="0.5" fill="currentColor"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+          <div class="skills-list">
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Data Analysis</span>
+                <span class="skill-pct">93%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="93%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Data Cleaning</span>
+                <span class="skill-pct">95%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="95%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Feature Engineering</span>
+                <span class="skill-pct">91%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="91%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Predictive Modeling</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="90%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Visualization</span>
+                <span class="skill-pct">86%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="86%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Data Engineering -->
+        <div class="skill-category-card glass-panel glass-panel-interactive reveal-on-scroll">
+          <div class="skill-category-header">
+            <div class="skill-category-title">
+              <div class="skill-cat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>
+              </div>
+              <h3>Data Engineering</h3>
+            </div>
+            <div class="skill-logos">
+              <span class="skill-logo-item" title="PostgreSQL / SQL">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><ellipse cx="12" cy="5" rx="9" ry="3" stroke="currentColor" stroke-width="2"/><path d="M3 5v14a9 3 0 0 0 18 0V5" stroke="currentColor" stroke-width="2"/></svg>
+              </span>
+              <span class="skill-logo-item" title="Python">
+                <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15.5v-3.5H7.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5H11V7.5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5V11h3.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5H14v3.5c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5z"/></svg>
+              </span>
+            </div>
+          </div>
+          <div class="skills-list">
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">ETL Pipelines</span>
+                <span class="skill-pct">88%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="88%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Data Processing</span>
+                <span class="skill-pct">92%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="92%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Workflow Automation</span>
+                <span class="skill-pct">91%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="91%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">OCR Pipelines</span>
+                <span class="skill-pct">89%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="89%"></div>
+              </div>
+            </div>
+            <div class="skill-progress-item">
+              <div class="skill-info">
+                <span class="skill-name">Database Optimization</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" data-percentage="90%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       7. PROFESSIONAL EXPERIENCE SECTION
+       ========================================================================== -->
+  <section class="section-wrapper" id="experience">
+    <div class="section-container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-tag">03 // Career Milestones</span>
+        <h2 class="section-title">Professional <span>Experience</span></h2>
+        <div class="section-desc">Demonstrated industry results in live manufacturing and engineering environments.</div>
+      </div>
+
+      <div class="experience-layout">
+        <div class="experience-timeline">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item reveal-on-scroll">
+            <div class="timeline-dot"></div>
+            
+            <div class="timeline-header">
+              <div class="timeline-role">
+                <h4>Applied Data Scientist</h4>
+                <div class="timeline-company">Seewise</div>
+              </div>
+              <div class="timeline-date">March 2024 – Present</div>
+            </div>
+
+            <div class="timeline-card glass-panel">
+              <ul class="timeline-achievements">
+                <li>Improved data accuracy by 30% using Python and SQL-based data transformation workflows.</li>
+                <li>Reduced manual processing effort by 40% through custom automation and ETL tools.</li>
+                <li>Improved dataset quality by 20% through custom annotation refinement, analysis, and data augmentation pipelines.</li>
+                <li>Reduced annotation inconsistencies by 25% using advanced algorithmic validation processes.</li>
+                <li>Built, customized, and deployed scalable computer vision models and pipelines for high-reliability industrial AI deployments.</li>
+              </ul>
+              
+              <div class="timeline-tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">OpenCV</span>
+                <span class="tech-tag">YOLO</span>
+                <span class="tech-tag">PyTorch</span>
+                <span class="tech-tag">Pandas</span>
+                <span class="tech-tag">NumPy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       8. FEATURED PROJECTS SECTION
+       ========================================================================== -->
+  <section class="section-wrapper" id="projects">
+    <div class="section-container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-tag">04 // Neural Repositories</span>
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <div class="section-desc">Selected artificial intelligence deployments, predictions, and analytical applications.</div>
+      </div>
+
+      <!-- Projects Filter Bar -->
+      <div class="projects-filter-bar reveal-on-scroll">
+        <button class="filter-btn active" data-filter="all">All Solutions</button>
+        <button class="filter-btn" data-filter="cv">Computer Vision</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning</button>
+        <button class="filter-btn" data-filter="ds">Data Science</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+        <!-- Project 1: Hyundai Human Detection -->
+        <div class="project-card glass-panel glass-panel-interactive reveal-on-scroll" data-category="cv">
+          <div class="project-thumbnail">
+            <div style="width:100%; height:100%; background: linear-gradient(135deg, #1e1b4b, #311042); position:relative;">
+              <!-- Abstract visual inside project thumb -->
+              <div style="position:absolute; top:20%; left:20%; width:60%; height:60%; border:2px dashed rgba(6,182,212,0.4); border-radius:10px; display:flex; justify-content:center; align-items:center; color:var(--accent-secondary); font-family:monospace; font-size:0.75rem;">
+                [HUMAN_DETECTION_ACTIVE]
+              </div>
+            </div>
+            <div class="project-card-overlay">
+              <span class="project-badge">Featured Project</span>
+            </div>
+          </div>
+          <div class="project-card-content">
+            <h3 class="project-card-title text-gradient-primary">Hyundai Human Detection System</h3>
+            <p class="project-card-desc">Developed a real-time restricted-area human detection system optimized for high safety standards in heavy machinery industrial environments.</p>
+            <ul class="project-key-achievements">
+              <li>Trained on a robust dataset of 15,000+ images.</li>
+              <li>Optimized specifically for foggy and low-light environmental conditions.</li>
+              <li>Achieved industry-grade high detection accuracy.</li>
+              <li>Enhanced overall industrial safety monitoring.</li>
+            </ul>
+            <div class="project-card-tech">
+              <span class="project-tech-tag">YOLOv8</span>
+              <span class="project-tech-tag">PyTorch</span>
+              <span class="project-tech-tag">OpenCV</span>
+              <span class="project-tech-tag">MediaPipe</span>
+            </div>
+            <div class="project-card-actions">
+              <a href="#" class="project-btn-link">
+                Analyze Solution
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <span class="project-btn-code">cv.model</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Hyundai Rear Lamp Detection -->
+        <div class="project-card glass-panel glass-panel-interactive reveal-on-scroll" data-category="cv">
+          <div class="project-thumbnail">
+            <div style="width:100%; height:100%; background: linear-gradient(135deg, #022c22, #083344); position:relative;">
+              <div style="position:absolute; top:25%; left:25%; width:50%; height:50%; border:2px solid rgba(139,92,246,0.3); border-radius:50%; display:flex; justify-content:center; align-items:center; color:var(--accent-primary); font-family:monospace; font-size:0.7rem;">
+                [REAR_LAMP_QC]
+              </div>
+            </div>
+            <div class="project-card-overlay">
+              <span class="project-badge">Quality Assurance</span>
+            </div>
+          </div>
+          <div class="project-card-content">
+            <h3 class="project-card-title">Hyundai Rear Lamp Inspection</h3>
+            <p class="project-card-desc">Built an automated vehicle rear lamp inspection system integrating fast localized classification algorithms for manufacturing assembly lines.</p>
+            <ul class="project-key-achievements">
+              <li>Real-time component evaluation.</li>
+              <li>High precision sub-millimeter grading.</li>
+              <li>Successfully deployed and running in active production.</li>
+            </ul>
+            <div class="project-card-tech">
+              <span class="project-tech-tag">YOLOv3</span>
+              <span class="project-tech-tag">OpenCV</span>
+              <span class="project-tech-tag">PyTorch</span>
+            </div>
+            <div class="project-card-actions">
+              <a href="#" class="project-btn-link">
+                View Architecture
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <span class="project-btn-code">qc.pipeline</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Bangalore Real Estate -->
+        <div class="project-card glass-panel glass-panel-interactive reveal-on-scroll" data-category="ml">
+          <div class="project-thumbnail">
+            <div style="width:100%; height:100%; background: linear-gradient(135deg, #7c2d12, #4c1d95); position:relative;">
+              <div style="position:absolute; top:30%; left:10%; right:10%; height:40%; display:flex; flex-direction:column; justify-content:space-between;">
+                <div style="height:2px; background:rgba(255,255,255,0.1);"></div>
+                <div style="height:2px; background:rgba(6,182,212,0.4);"></div>
+                <div style="height:2px; background:rgba(255,255,255,0.1);"></div>
+              </div>
+            </div>
+            <div class="project-card-overlay">
+              <span class="project-badge">Predictive ML</span>
+            </div>
+          </div>
+          <div class="project-card-content">
+            <h3 class="project-card-title text-gradient-primary">Bangalore Real Estate Price Prediction</h3>
+            <p class="project-card-desc">Designed and deployed a highly accurate machine learning system that predicts residential real estate valuations using multidimensional regression pipelines.</p>
+            <ul class="project-key-achievements">
+              <li>Comprehensive data preprocessing and cleansing.</li>
+              <li>Advanced feature engineering for spatial analytics.</li>
+              <li>Extensive algorithm model comparison validation.</li>
+              <li>Web application deployment for real-time inference.</li>
+            </ul>
+            <div class="project-card-tech">
+              <span class="project-tech-tag">TensorFlow</span>
+              <span class="project-tech-tag">Scikit-Learn</span>
+              <span class="project-tech-tag">Pandas</span>
+              <span class="project-tech-tag">NumPy</span>
+              <span class="project-tech-tag">HTML</span>
+              <span class="project-tech-tag">CSS</span>
+            </div>
+            <div class="project-card-actions">
+              <a href="#" class="project-btn-link">
+                Deploy Console
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <span class="project-btn-code">regression.py</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: ML Suite Predictive Analytics -->
+        <div class="project-card glass-panel glass-panel-interactive reveal-on-scroll" data-category="ds" style="grid-column: span 3;">
+          <div class="project-card-content" style="padding: 2.2rem;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:1.5rem; flex-wrap:wrap; gap:1rem;">
+              <div>
+                <span class="project-badge" style="background-color: var(--accent-highlight); margin-bottom:0.8rem; display:inline-block;">Multi-Model Suite</span>
+                <h3 class="project-card-title text-gradient-nebula" style="font-size:1.6rem; margin-bottom:0.25rem;">Machine Learning Solutions</h3>
+                <p class="project-card-desc" style="font-size:0.95rem; max-width:750px;">A collection of specialized algorithmic predictions deployed to solve high-impact forecasting tasks across diverse fields (medical, commodities, consumer vehicles).</p>
+              </div>
+              <span class="project-btn-code" style="font-family:'Fira Code';">analytics.suite</span>
+            </div>
+            
+            <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:1.5rem; margin-bottom:2rem; border-top:1px solid var(--border-color); padding-top:1.5rem;">
+              <div class="glass-panel" style="padding:1.2rem; background:rgba(255,255,255,0.01);">
+                <h4 style="font-weight:700; color:var(--accent-secondary); margin-bottom:0.5rem;">Health Diagnostics</h4>
+                <p style="font-size:0.85rem; color:var(--text-secondary); line-height:1.4; margin-bottom:0.8rem;">Classifying clinical biomarkers and features for Parkinson's Disease Prediction, Diabetes Prediction, Heart Disease Prediction, and Breast Cancer Prediction.</p>
+                <div style="font-family:'Fira Code'; font-size:0.75rem; color:var(--text-muted);">SVM / Random Forest / Logistic Regression</div>
+              </div>
+              <div class="glass-panel" style="padding:1.2rem; background:rgba(255,255,255,0.01);">
+                <h4 style="font-weight:700; color:var(--accent-primary); margin-bottom:0.5rem;">Commodity Forecasting</h4>
+                <p style="font-size:0.85rem; color:var(--text-secondary); line-height:1.4; margin-bottom:0.8rem;">Time-series regression models trained to predict precise value variations for Gold Price Prediction.</p>
+                <div style="font-family:'Fira Code'; font-size:0.75rem; color:var(--text-muted);">Lasso Regression / XGBoost</div>
+              </div>
+              <div class="glass-panel" style="padding:1.2rem; background:rgba(255,255,255,0.01);">
+                <h4 style="font-weight:700; color:var(--accent-highlight); margin-bottom:0.5rem;">Vehicle Valuations</h4>
+                <p style="font-size:0.85rem; color:var(--text-secondary); line-height:1.4; margin-bottom:0.8rem;">Multi-factor valuation algorithms optimized for Car Price Prediction based on market features.</p>
+                <div style="font-family:'Fira Code'; font-size:0.75rem; color:var(--text-muted);">Random Forest / XGBoost / Neural Networks</div>
+              </div>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+              <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                <span class="project-tech-tag">XGBoost</span>
+                <span class="project-tech-tag">Random Forest</span>
+                <span class="project-tech-tag">Lasso Regression</span>
+                <span class="project-tech-tag">SVM</span>
+                <span class="project-tech-tag">Logistic Regression</span>
+                <span class="project-tech-tag">Neural Networks</span>
+              </div>
+              <a href="#" class="btn-secondary" style="padding:0.6rem 1.4rem; font-size:0.85rem; border-radius:8px;">
+                Explore Suite Architecture
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       9. ACHIEVEMENT HIGHLIGHTS SECTION
+       ========================================================================== -->
+  <section class="section-wrapper" id="achievements">
+    <div class="section-container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-tag">05 // High Performance</span>
+        <h2 class="section-title">Achievement <span>Highlights</span></h2>
+        <div class="section-desc">Visual metrics representing excellence in operations, optimization, and engineering.</div>
+      </div>
+
+      <div class="achievements-grid">
+        <!-- Card 1 -->
+        <div class="achievement-card glass-panel glass-panel-interactive reveal-on-scroll">
+          <div class="achievement-card-icon">🏆</div>
+          <h4 class="achievement-card-title">Industrial Deployments</h4>
+          <p class="achievement-card-desc">Successfully deployed AI models directly in heavy manufacturing lines.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="achievement-card glass-panel glass-panel-interactive reveal-on-scroll" style="transition-delay: 0.1s;">
+          <div class="achievement-card-icon">⚡</div>
+          <h4 class="achievement-card-title">Workflow Automation</h4>
+          <p class="achievement-card-desc">Achieved a 40% reduction in manual operating effort via script frameworks.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="achievement-card glass-panel glass-panel-interactive reveal-on-scroll" style="transition-delay: 0.2s;">
+          <div class="achievement-card-icon">🎯</div>
+          <h4 class="achievement-card-title">CV Specialist</h4>
+          <p class="achievement-card-desc">Engineered multiple production-grade real-time detection systems.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="achievement-card glass-panel glass-panel-interactive reveal-on-scroll" style="transition-delay: 0.3s;">
+          <div class="achievement-card-icon">📈</div>
+          <h4 class="achievement-card-title">Data Quality Expert</h4>
+          <p class="achievement-card-desc">Optimized training datasets by 20% using validation augmentations.</p>
+        </div>
+        <!-- Card 5 -->
+        <div class="achievement-card glass-panel glass-panel-interactive reveal-on-scroll" style="transition-delay: 0.4s;">
+          <div class="achievement-card-icon">🤖</div>
+          <h4 class="achievement-card-title">AI Innovation</h4>
+          <p class="achievement-card-desc">Engineered scalable models combining deep CV and diagnostic predictors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       10. GITHUB CONTRIBUTION GRAPH SECTION
+       ========================================================================== -->
+  <section class="section-wrapper">
+    <div class="section-container">
+      <div class="github-grid-card glass-panel reveal-on-scroll">
+        <div class="github-grid-header">
+          <div class="github-title">
+            <svg class="github-title-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            <div>
+              <h4>GitHub Development Activity</h4>
+              <span>Syncing codebase updates from machine learning repositories</span>
+            </div>
+          </div>
+          <div class="github-stats-row">
+            <div class="github-stat">
+              <span class="github-stat-num" id="github-commits-count">1,842</span>
+              <span class="github-stat-lbl">Contributions (L12M)</span>
+            </div>
+            <div class="github-stat">
+              <span class="github-stat-num">98.4%</span>
+              <span class="github-stat-lbl">Build Success Rate</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="github-scroll-container">
+          <!-- The visual cells grid will be dynamically generated by JS for neat timelines -->
+          <div class="github-grid-calendar" id="github-calendar"></div>
+        </div>
+
+        <div class="github-grid-footer">
+          <span>Continuous Integration / Automated Validation active</span>
+          <div class="github-legend">
+            <span class="github-legend-less">Less</span>
+            <span class="github-day-cell github-cell-0"></span>
+            <span class="github-day-cell github-cell-1"></span>
+            <span class="github-day-cell github-cell-2"></span>
+            <span class="github-day-cell github-cell-3"></span>
+            <span class="github-day-cell github-cell-4"></span>
+            <span class="github-legend-more">More</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       11. EDUCATION & TIMELINE CARD
+       ========================================================================== -->
+  <section class="section-wrapper education-section" id="education">
+    <div class="section-container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-tag">06 // Academic Foundation</span>
+        <h2 class="section-title">Academic <span>History</span></h2>
+        <div class="section-desc">Formal background and electrical foundations supporting model designs.</div>
+      </div>
+
+      <div class="education-card glass-panel reveal-on-scroll">
+        <div class="education-header">
+          <div class="edu-degree">
+            <h4>Bachelor of Engineering</h4>
+            <div class="edu-college">Panimalar Engineering College</div>
+            <div class="edu-university">Anna University</div>
+          </div>
+          <div class="edu-date">2019 – 2023</div>
+        </div>
+        
+        <div class="education-details">
+          <div class="edu-meta-list">
+            <div class="edu-meta-item">
+              <span class="edu-lbl">Specialization</span>
+              <span class="edu-val">Electronics & Communication</span>
+            </div>
+            <div class="edu-meta-item">
+              <span class="edu-lbl">Academic Score</span>
+              <span class="edu-val">87.5% Cumulative Grade</span>
+            </div>
+            <div class="edu-meta-item">
+              <span class="edu-lbl">Status</span>
+              <span class="edu-val">First Class with Distinction</span>
+            </div>
+          </div>
+
+          <div class="edu-specialization">
+            <p>Acquired strong mathematical grounding in Signal Processing, Information Theory, Optimization Algorithms, and Computational Linear Algebra, directly translating to advanced computer vision modeling and neural architectures.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       12. INTERACTIVE EXTRA COMPONENTS (Testimonials & Tech Blogs)
+       ========================================================================== -->
+  <section class="section-wrapper" style="padding-top: 0;">
+    <div class="section-container">
+      <div class="extras-grid">
+        <!-- Testimonials -->
+        <div class="testimonials-panel glass-panel reveal-left">
+          <div class="testimonials-title-row">
+            <h4>System Endorsements</h4>
+            <div class="testimonial-controls">
+              <button class="testimonial-ctrl-btn" id="prev-testimonial" aria-label="Previous Endorsement">←</button>
+              <button class="testimonial-ctrl-btn" id="next-testimonial" aria-label="Next Endorsement">→</button>
+            </div>
+          </div>
+
+          <div class="testimonial-slider">
+            <!-- Slide 1 -->
+            <div class="testimonial-slide active">
+              <p class="testimonial-text">"Shameer's implementation of real-time detection systems on the production line drastically optimized our quality checkpoints. The accuracy in fog and low-light environments exceeded all safety requirements."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-author-avatar">SE</div>
+                <div class="testimonial-author-info">
+                  <span class="testimonial-author-name">Seewise Eng</span>
+                  <span class="testimonial-author-role">Senior AI Deployments Manager</span>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <p class="testimonial-text">"Shameer has a deep understanding of data validation and annotation frameworks. The automation workflows he built saved our teams hours of redundant operations while raising the precision thresholds of our core models."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-author-avatar">ML</div>
+                <div class="testimonial-author-info">
+                  <span class="testimonial-author-name">Machine Learning Lead</span>
+                  <span class="testimonial-author-role">Director of Quality Assurance</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech Blogs -->
+        <div class="blog-panel glass-panel reveal-right">
+          <div class="blog-header">
+            <h4>Technical Articles</h4>
+            <a href="#" style="font-size:0.8rem; color:var(--accent-secondary); font-weight:600;">View All →</a>
+          </div>
+          <div class="blog-list">
+            <!-- Blog 1 -->
+            <a href="#" class="blog-item-link">
+              <div class="blog-item-thumbnail">
+                <div style="width:100%; height:100%; background: linear-gradient(135deg, #1e152a, #0b1c2b); display:flex; justify-content:center; align-items:center; color:rgba(255,255,255,0.1); font-size:1.5rem;">YOLO</div>
+              </div>
+              <div class="blog-item-info">
+                <span class="blog-item-date">May 14, 2026</span>
+                <h5 class="blog-item-title">Optimizing Real-time Object Detectors for Foggy Manufacturing Floors</h5>
+                <span class="blog-item-readtime">8 min read • Computer Vision</span>
+              </div>
+            </a>
+            <!-- Blog 2 -->
+            <a href="#" class="blog-item-link">
+              <div class="blog-item-thumbnail">
+                <div style="width:100%; height:100%; background: linear-gradient(135deg, #0e1e24, #1c142c); display:flex; justify-content:center; align-items:center; color:rgba(255,255,255,0.1); font-size:1.5rem;">SQL</div>
+              </div>
+              <div class="blog-item-info">
+                <span class="blog-item-date">Apr 28, 2026</span>
+                <h5 class="blog-item-title">Constructing High-Throughput ETL Processing Pipelines Using SQL</h5>
+                <span class="blog-item-readtime">5 min read • Data Science</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       13. CONTACT SECTION
+       ========================================================================== -->
+  <section class="section-wrapper" id="contact">
+    <div class="section-container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-tag">07 // Uplink Channel</span>
+        <h2 class="section-title">Contact <span>Me</span></h2>
+        <div class="section-desc">Establish a communication line for AI development, consulting, or project collaborations.</div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-panel reveal-left">
+          <h3 class="contact-card-subheading text-gradient-primary">Let's build the next generation of industrial intelligence.</h3>
+          <p class="contact-summary">I'm always open to discussing new computer vision solutions, deep learning model architectures, and large-scale industrial data automation projects. Drop a line to connect.</p>
+          
+          <div class="contact-list">
+            <!-- Mail -->
+            <a href="mailto:sameershahul.study@gmail.com" class="contact-item-link">
+              <div class="contact-item-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div class="contact-item-details">
+                <span class="contact-item-lbl">Email Address</span>
+                <span class="contact-item-val">sameershahul.study@gmail.com</span>
+              </div>
+            </a>
+            
+            <!-- Phone -->
+            <a href="tel:+916374465890" class="contact-item-link">
+              <div class="contact-item-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="contact-item-details">
+                <span class="contact-item-lbl">Direct Call</span>
+                <span class="contact-item-val">+91 6374465890</span>
+              </div>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/shameer-shahul-m-7a83331b3/" target="_blank" class="contact-item-link">
+              <div class="contact-item-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div class="contact-item-details">
+                <span class="contact-item-lbl">LinkedIn</span>
+                <span class="contact-item-val">in/shameer-shahul-m</span>
+              </div>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/sameershahul" target="_blank" class="contact-item-link">
+              <div class="contact-item-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5 0 .02.01.03.02.05A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </div>
+              <div class="contact-item-details">
+                <span class="contact-item-lbl">GitHub Codebases</span>
+                <span class="contact-item-val">github.com/sameershahul</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-card glass-panel reveal-right">
+          <h4 class="form-title">Send Direct Message</h4>
+          <p class="form-subtitle">Your transmission will be parsed and logged inside the responder queue.</p>
+          
+          <form class="contact-form" id="contact-form-element">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="form-name" class="form-label">Full Name</label>
+                <input type="text" id="form-name" class="form-input" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="form-email" class="form-label">Email Address</label>
+                <input type="email" id="form-email" class="form-input" placeholder="john@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="form-subject" class="form-label">Transmission Subject</label>
+              <input type="text" id="form-subject" class="form-input" placeholder="AI Model Collaboration" required>
+            </div>
+
+            <div class="form-group">
+              <label for="form-message" class="form-label">Message Payload</label>
+              <textarea id="form-message" class="form-input" placeholder="Specify project requirements, model specifications, or scheduling proposals..." required></textarea>
+            </div>
+
+            <button type="submit" class="form-submit-btn">
+              <span>Transmit Payload</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       14. TOAST DISPATCHER
+       ========================================================================== -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- ==========================================================================
+       15. PREMIUM FOOTER
+       ========================================================================== -->
+  <footer class="footer-section">
+    <div class="section-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            SHAMEER<span class="logo-dot"></span>
+          </div>
+          <p class="footer-brand-tagline">Building Intelligent Systems That Drive Real-World Impact Through AI and Computer Vision.</p>
+          <div class="footer-social-links">
+            <a href="https://www.linkedin.com/in/shameer-shahul-m-7a83331b3/" target="_blank" class="social-circle-link" title="LinkedIn" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://github.com/sameershahul" target="_blank" class="social-circle-link" title="GitHub" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5 0 .02.01.03.02.05A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            </a>
+            <a href="mailto:sameershahul.study@gmail.com" class="social-circle-link" title="Mail" aria-label="Mail">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links-col">
+          <h5>Map Coordinates</h5>
+          <ul class="footer-links-list">
+            <li><a href="#hero">00 // Home-Shell</a></li>
+            <li><a href="#about">01 // Agent Biography</a></li>
+            <li><a href="#skills">02 // Core Matrix</a></li>
+            <li><a href="#experience">03 // Career Milestones</a></li>
+            <li><a href="#projects">04 // Neural Repositories</a></li>
+            <li><a href="#contact">07 // Uplink Channel</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-brand-card glass-panel">
+          <div class="footer-card-heading">Active Pipeline Monitoring</div>
+          <p class="footer-card-text">Model evaluation and server state validation systems are fully operational.</p>
+          <div class="footer-status-indicator">
+            <span class="status-pulse-dot"></span>
+            <span>SYSTEM ACTIVE (CV-Agent v3.5)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-credits">
+          &copy; 2026 SHAMEER SHAHUL M. Crafted with pure CSS & canvas nodes.
+        </div>
+        <div class="footer-bottom-links">
+          <a href="#">Terms of Use</a>
+          <a href="#">Algorithmic Privacy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
